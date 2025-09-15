@@ -25,7 +25,6 @@ const VideoPlayer = () => {
       }
       setIsMuted(true);
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -43,7 +42,6 @@ const VideoPlayer = () => {
     };
   }, []);
 
-  // Hide controls after 3 seconds of inactivity
   useEffect(() => {
     const timer = setTimeout(() => {
       if (isPlaying) setShowControls(false);
